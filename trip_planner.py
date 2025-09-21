@@ -3,7 +3,7 @@ import os
 from groq import Groq
 
 # OpenWeatherMap setup
-OWM_API_KEY = "7d7f944e8a781f9b27afd25576bafcbd"  # New valid API key
+OWM_API_KEY = ""  # New valid API key
 OWM_BASE_URL = "http://api.openweathermap.org/data/2.5/weather"
 
 def get_weather(city):
